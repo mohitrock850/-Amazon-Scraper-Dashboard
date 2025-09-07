@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# Virtual environment
+venv/
+
+# Scraped data
+data/
+
+# OS-related files
+.DS_Store
+
+# IDE and Editor files
+.vscode/
+
+# Other temporary files
+*.pyc
